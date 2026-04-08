@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dog Grooming by Hayley | All Breeds & Coat Types | Chaddesden, Derby</title>
+    <meta name="description" content="Dog Grooming by Hayley - Professional grooming for all breeds and coat types in Chaddesden, Derby. Call 07845 659084 to book.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&display=swap" rel="stylesheet">
+    <style>
+        :root{--primary:#D4789C;--primary-dark:#B85F82;--secondary:#7B6BA5;--accent:#F2C078;--dark:#2B2040;--light:#FBF7FC;--white:#FFF;--grey:#6E6480;--blush:#F9EFF3}
+        *{margin:0;padding:0;box-sizing:border-box}
+        body{font-family:'DM Sans',sans-serif;color:var(--dark);line-height:1.6}
+        h1,h2,h3{font-family:'DM Serif Display',serif}
+        nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(255,255,255,.97);backdrop-filter:blur(10px);box-shadow:0 2px 20px rgba(0,0,0,.06);padding:.8rem 2rem;display:flex;align-items:center;justify-content:space-between}
+        .nav-brand{font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--primary);text-decoration:none}
+        .nav-links{display:flex;gap:2rem;list-style:none}
+        .nav-links a{text-decoration:none;color:var(--dark);font-weight:500;transition:color .3s}
+        .nav-links a:hover{color:var(--primary)}
+        .nav-cta{background:var(--primary);color:white!important;padding:.6rem 1.4rem;border-radius:50px;font-weight:600}
+        .hero{min-height:100vh;background:linear-gradient(135deg,var(--light) 0%,var(--blush) 50%,#EDE5F2 100%);display:flex;align-items:center;padding:7rem 2rem 4rem}
+        .hero-inner{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:center}
+        .hero h1{font-size:3rem;line-height:1.1;margin-bottom:1rem}.hero h1 span{color:var(--primary)}
+        .hero-sub{font-size:1.15rem;color:var(--grey);margin-bottom:2rem;max-width:480px}
+        .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
+        .btn{display:inline-flex;align-items:center;gap:.5rem;padding:1rem 2rem;border-radius:50px;font-weight:600;text-decoration:none;transition:all .3s;border:none;cursor:pointer;font-size:1rem}
+        .btn-primary{background:var(--primary);color:white;box-shadow:0 4px 15px rgba(212,120,156,.3)}
+        .btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 25px rgba(212,120,156,.4)}
+        .btn-outline{border:2px solid var(--primary);color:var(--primary);background:transparent}
+        .btn-outline:hover{background:var(--primary);color:white}
+        .hero-card{background:white;border-radius:24px;padding:2.5rem;box-shadow:0 20px 60px rgba(0,0,0,.08);text-align:center}
+        .hero-logo{width:130px;height:130px;background:linear-gradient(135deg,var(--primary),var(--secondary));border-radius:50%;margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center;font-size:3.5rem}
+        .hero-badge{display:inline-flex;align-items:center;gap:.4rem;background:var(--blush);color:var(--primary-dark);padding:.4rem 1rem;border-radius:50px;font-size:.85rem;font-weight:600;margin-top:1rem}
+        .services{padding:6rem 2rem;background:var(--white)}
+        .section-header{text-align:center;max-width:600px;margin:0 auto 4rem}
+        .section-header h2{font-size:2.3rem;margin-bottom:.6rem}
+        .section-header p{color:var(--grey);font-size:1.05rem}
+        .services-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+        .service-card{background:var(--light);border-radius:20px;padding:2.5rem 2rem;text-align:center;transition:transform .3s,box-shadow .3s}
+        .service-card:hover{transform:translateY(-5px);box-shadow:0 10px 30px rgba(0,0,0,.06)}
+        .service-icon{width:70px;height:70px;background:linear-gradient(135deg,var(--primary),var(--secondary));border-radius:16px;margin:0 auto 1.5rem;display:flex;align-items:center;justify-content:center;font-size:2rem}
+        .service-card h3{font-size:1.2rem;margin-bottom:.5rem}
+        .service-card p{color:var(--grey);font-size:.93rem}
+        .why{padding:6rem 2rem;background:linear-gradient(135deg,var(--secondary),var(--dark))}
+        .why,.why h2,.why p{color:white}
+        .why .section-header p{opacity:.8}
+        .why-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(2,1fr);gap:2rem}
+        .why-card{background:rgba(255,255,255,.08);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.15);border-radius:20px;padding:2rem;display:flex;gap:1.2rem}
+        .why-icon{font-size:2rem;flex-shrink:0;width:55px;height:55px;background:rgba(255,255,255,.12);border-radius:14px;display:flex;align-items:center;justify-content:center}
+        .why-card h3{font-size:1.1rem;margin-bottom:.3rem}
+        .why-card p{font-size:.9rem;opacity:.85}
+        .reviews{padding:6rem 2rem;background:var(--light)}
+        .reviews-grid{max-width:1100px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem}
+        .review-card{background:white;border-radius:20px;padding:2rem;position:relative;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+        .review-card::before{content:'\201C';font-size:4rem;color:var(--primary);opacity:.15;position:absolute;top:.5rem;left:1.2rem;font-family:serif}
+        .review-stars{color:var(--accent);margin-bottom:.8rem;font-size:1.1rem}
+        .review-text{color:var(--grey);font-size:.93rem;margin-bottom:1rem;font-style:italic}
+        .reviewer{font-weight:600;font-size:.88rem}.reviewer span{color:var(--grey);font-weight:400}
+        .contact{padding:6rem 2rem;background:var(--dark);color:white}
+        .contact .section-header h2{color:white}.contact .section-header p{color:rgba(255,255,255,.7)}
+        .contact-grid{max-width:900px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+        .contact-info{display:flex;flex-direction:column;gap:1.5rem}
+        .contact-item{display:flex;align-items:center;gap:1rem}
+        .contact-icon{width:48px;height:48px;background:var(--primary);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0}
+        .contact-item h4{font-size:.82rem;opacity:.6;margin-bottom:.1rem;font-weight:400}
+        .contact-item p{font-size:1rem;font-weight:500}
+        .contact-item a{color:white;text-decoration:none}.contact-item a:hover{color:var(--accent)}
+        .contact-map{background:rgba(255,255,255,.05);border-radius:20px;overflow:hidden;min-height:280px}
+        .contact-map iframe{width:100%;height:100%;border:0}
+        footer{background:#1A1328;color:rgba(255,255,255,.4);padding:2rem;text-align:center;font-size:.85rem}
+        footer a{color:var(--accent);text-decoration:none}
+        .mobile-menu-btn{display:none;background:none;border:none;font-size:1.5rem;cursor:pointer;color:var(--dark)}
+        @media(max-width:768px){.nav-links{display:none}.mobile-menu-btn{display:block}.hero-inner{grid-template-columns:1fr;text-align:center}.hero h1{font-size:2.2rem}.hero-sub{margin:0 auto 2rem}.hero-btns{justify-content:center}.services-grid,.reviews-grid{grid-template-columns:1fr}.why-grid,.contact-grid{grid-template-columns:1fr}}
+    </style>
+</head>
+<body>
+<nav>
+    <a href="#" class="nav-brand">Dog Grooming by Hayley</a>
+    <ul class="nav-links">
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">About</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="tel:07845659084" class="nav-cta">Call Now</a></li>
+    </ul>
+    <button class="mobile-menu-btn" onclick="document.querySelector('.nav-links').classList.toggle('show')">&#9776;</button>
+</nav>
+
+<section class="hero">
+    <div class="hero-inner">
+        <div>
+            <h1>Expert Grooming for <span>Every Breed</span></h1>
+            <p class="hero-sub">Professional dog grooming for all breeds and coat types in Chaddesden, Derby. Whether your pup needs a full makeover or a quick tidy, Hayley's got you covered.</p>
+            <div class="hero-btns">
+                <a href="tel:07845659084" class="btn btn-primary">&#128222; 07845 659084</a>
+                <a href="#services" class="btn btn-outline">Our Services</a>
+            </div>
+        </div>
+        <div class="hero-card">
+            <div class="hero-logo">&#128021;</div>
+            <h3 style="font-size:1.3rem;">Dog Grooming by Hayley</h3>
+            <p style="color:var(--grey);margin-top:.3rem;">Chaddesden, Derby</p>
+            <div style="color:var(--accent);margin-top:.8rem;font-size:1.2rem;">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+            <div class="hero-badge">&#10003; 1,000+ Facebook Followers</div>
+        </div>
+    </div>
+</section>
+
+<section class="services" id="services">
+    <div class="section-header"><h2>Grooming Services</h2><p>Tailored grooming for every breed, size, and coat type.</p></div>
+    <div class="services-grid">
+        <div class="service-card"><div class="service-icon">&#9986;</div><h3>Full Groom</h3><p>Complete transformation including bath, blow-dry, full clip or hand-strip, ear clean, nail trim and finishing touches.</p></div>
+        <div class="service-card"><div class="service-icon">&#128705;</div><h3>Bath &amp; Tidy</h3><p>Refreshing bath, blow-dry and brush out with a tidy of face, paws and sanitary areas. Perfect between full grooms.</p></div>
+        <div class="service-card"><div class="service-icon">&#128062;</div><h3>Puppy Package</h3><p>A gentle introduction to grooming for your puppy. Building positive experiences from the very first visit.</p></div>
+        <div class="service-card"><div class="service-icon">&#127775;</div><h3>Hand Stripping</h3><p>Traditional hand stripping for wire-coated breeds. Maintaining proper coat texture and colour.</p></div>
+        <div class="service-card"><div class="service-icon">&#9997;</div><h3>Nail Clipping</h3><p>Quick, safe nail trimming. Available as a standalone appointment or as part of any grooming service.</p></div>
+        <div class="service-card"><div class="service-icon">&#128171;</div><h3>De-shedding Treatment</h3><p>Specialist de-shedding for heavy-coated breeds. Reduce hair around the home and keep your dog comfortable.</p></div>
+    </div>
+</section>
+
+<section class="why" id="why">
+    <div class="section-header"><h2>Why Choose Hayley?</h2><p>Trusted by over 1,000 followers on Facebook.</p></div>
+    <div class="why-grid">
+        <div class="why-card"><div class="why-icon">&#128062;</div><div><h3>All Breeds Welcome</h3><p>From tiny Chihuahuas to giant Great Danes. Experience with every coat type and temperament.</p></div></div>
+        <div class="why-card"><div class="why-icon">&#10084;&#65039;</div><div><h3>Gentle &amp; Patient</h3><p>Every dog is treated with care and patience. Nervous dogs are given extra time and reassurance.</p></div></div>
+        <div class="why-card"><div class="why-icon">&#127891;</div><div><h3>Professionally Trained</h3><p>Qualified and experienced groomer delivering salon-quality results every time.</p></div></div>
+        <div class="why-card"><div class="why-icon">&#128205;</div><div><h3>Local to Derby</h3><p>Conveniently located in Chaddesden. Easy to find with parking available.</p></div></div>
+    </div>
+</section>
+
+<section class="reviews" id="reviews">
+    <div class="section-header"><h2>Happy Dogs &amp; Owners</h2><p>See why our clients keep coming back.</p></div>
+    <div class="reviews-grid">
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Hayley is brilliant with my dog. Always comes back looking gorgeous and smelling amazing. Wouldn't go anywhere else!"</p><div class="reviewer">Happy Customer <span>&bull; Facebook</span></div></div>
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Fantastic groomer - handles my nervous rescue dog so well. Patient, gentle and really skilled. Highly recommend to everyone!"</p><div class="reviewer">Regular Client <span>&bull; Facebook</span></div></div>
+        <div class="review-card"><div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p class="review-text">"Best groomer in Derby! My Cockapoo always looks perfect. Great communication and flexible with appointments too."</p><div class="reviewer">Loyal Customer <span>&bull; Facebook</span></div></div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <div class="section-header"><h2>Book An Appointment</h2><p>Give Hayley a call to book your dog's grooming session.</p></div>
+    <div class="contact-grid">
+        <div class="contact-info">
+            <div class="contact-item"><div class="contact-icon">&#128222;</div><div><h4>Phone</h4><p><a href="tel:07845659084">07845 659084</a></p></div></div>
+            <div class="contact-item"><div class="contact-icon">&#128205;</div><div><h4>Location</h4><p>Chaddesden, Derby</p></div></div>
+            <div class="contact-item"><div class="contact-icon">&#128216;</div><div><h4>Facebook</h4><p><a href="https://www.facebook.com/doggroomingbyhayley" target="_blank">Dog Grooming by Hayley</a></p></div></div>
+        </div>
+        <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4828!2d-1.43!3d52.93!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sChaddesden%2C+Derby!5e0!3m2!1sen!2suk!4v1" allowfullscreen loading="lazy"></iframe>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2025 Dog Grooming by Hayley &bull; Professional Dog Grooming in Chaddesden, Derby</p>
+    <p style="margin-top:.4rem;">Website by <a href="https://innov8workflows.co.uk" target="_blank">Innov8 Workflows</a></p>
+</footer>
+</body>
+</html>
